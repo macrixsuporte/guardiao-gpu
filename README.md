@@ -2,6 +2,9 @@
 
 O Adrenalin apaga o ajuste da placa de vídeo quando o PC desliga errado. O Guardião guarda o seu ajuste (clock, tensão, memória e curva da ventoinha) e devolve sozinho.
 
+> [!WARNING]
+> **Só funciona com placas de vídeo AMD (Radeon).** Tem NVIDIA ou Intel? Use o MSI Afterburner.
+
 **[Baixar o instalador](https://github.com/macrixsuporte/guardiao-gpu/raw/main/Instalar-GuardiaoGPU.exe)** · Windows 10 ou 11 de 64 bits · placa AMD com o AMD Software: Adrenalin Edition
 
 ![Painel do Guardião da GPU](painel.png)
@@ -20,7 +23,7 @@ O Adrenalin apaga o ajuste da placa de vídeo quando o PC desliga errado. O Guar
 | Outras RX 5000 a RX 9000 | Feito para funcionar, testado só em simulação |
 | RX 400, RX 500 e Vega | Idem, se o driver ainda aceitar o programa |
 | Notebook e vídeo integrado | Só se o Adrenalin liberar o ajuste manual |
-| NVIDIA e Intel | Não funciona |
+| **NVIDIA e Intel** | **Não funciona** |
 
 ## O que volta depois de uma queda
 
