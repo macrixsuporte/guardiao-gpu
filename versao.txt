@@ -1,0 +1,5 @@
+versao=3.1
+arquivo=Instalar-GuardiaoGPU.exe
+sha256=c2034f350ac121996fa374acf08ee4bc4ae8e10c070e7a0aed25ed3d161961d9
+tamanho=347025
+novidades=Primeira versão pública, com atualização automática.
