@@ -9,11 +9,18 @@ O Adrenalin apaga o ajuste da placa de vídeo quando o PC desliga errado. O Guar
 
 ![Painel do Guardião da GPU](painel.png)
 
+*Os perfis da foto são só exemplos. O programa vem sem nenhum.*
+
 ## Como usar
 
 1. Abra o instalador. Se o Windows avisar que o app é desconhecido, clique em **Mais informações > Executar assim mesmo**. O aviso aparece porque o programa não tem assinatura digital.
 2. No Adrenalin, deixe a placa como você gosta e jogue um pouco para ver se fica estável.
 3. No Guardião, clique em **Salvar ajuste atual**.
+
+Já tem um perfil guardado? Clique em **Importar arquivo** e escolha o seu `.perfil` do Guardião ou `.xml` exportado do Adrenalin. **Abrir pasta** mostra onde os seus perfis ficam.
+
+> [!NOTE]
+> Cada placa aguenta um ajuste diferente, mesmo sendo do mesmo modelo. Por isso o programa não traz perfil pronto e não aceita perfil de outro modelo.
 
 ## Funciona na minha placa?
 
