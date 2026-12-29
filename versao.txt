@@ -1,5 +1,5 @@
-versao=3.2
+versao=3.3
 arquivo=Instalar-GuardiaoGPU.exe
-sha256=85df8ed986199e820c0bef930402a6519df6624dbe146348cb195b0768d29de2
-tamanho=346788
-novidades=O programa vem sem nenhum perfil e a pasta dos perfis ganhou um botão no painel.
+sha256=56cbc8c98083a1406d1d0dca3dbb2ff45d391f46b08f0ff98fd51e6fb7d49f76
+tamanho=358559
+novidades=Aba Monitor com mínima, máxima, média e gráfico de cada leitura. O painel também ficou mais leve.

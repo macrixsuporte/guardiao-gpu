@@ -22,6 +22,16 @@ Já tem um perfil guardado? Clique em **Importar arquivo** e escolha o seu `.per
 > [!NOTE]
 > Cada placa aguenta um ajuste diferente, mesmo sendo do mesmo modelo. Por isso o programa não traz perfil pronto e não aceita perfil de outro modelo.
 
+## Monitor
+
+![Aba Monitor, com mínima, máxima e média de cada leitura](monitor.png)
+
+*As leituras da foto são de exemplo.*
+
+A aba **Monitor** mostra temperatura, clock, consumo, uso e ventoinha com o valor de agora, a mínima, a máxima e a média. Clique em uma linha para ver o gráfico dela, com até 30 minutos.
+
+Ele continua medindo com o painel fechado, então dá para jogar e conferir depois até onde a placa chegou. O botão **Zerar** recomeça a contagem. Só aparecem as leituras que a sua placa informa.
+
 ## Funciona na minha placa?
 
 | Placa | Situação |
